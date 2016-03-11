@@ -1,11 +1,4 @@
-ECE 387 Midterm Project Report
+##ECE 387 Midterm Project Report
     <“Embedded system is a computer system with a dedicated function within a larger mechanical or electrical system.” In embedded system, many hardware and mechanical parts compose a completed devise and there is a microcontroller to control all components. For this midterm project, we design a simple embedded system: distance sensor alarm.>
-
-    <This distance sensor alarm is used to detect objects and calculate specific distance value that can be displayed in a screen to let people know it clearly and directly. If distance value is smaller than 30cm, three LED lights will successively light and buzzer will produce sharper sound to remind people as distance become smaller. If distance is larger than 50cm, it will display “out of range”, lights and buzzer keeps state LOW. >
-
-   <The microcontroller I used is Arduino UNO and main chips and components I used in distance sensor alarm are an ultrasonic sensor: HC-SR04, three LED lights, a buzzer and a 1602 LCD liquid crystal screen. Through control Arudino UNO by software Arduino to further control these chips and components.>
-
-    <The most important chip: ultrasonic sensor, is used to detect object by sending a 40kHz signal, if it receives a pulse signal back, which means there is a object in front of it. Since human can only hear sound frequency from 20Hz to 20kHz, this sensor has almost no noise while working. Its detection range is from 2cm to 4m and accuracy could reach to 3mm, which is very precise. Because ultrasonic sensor could record time from sending signal to receiving pulse signal back, we can calculate specific distance value by formula distance=(duration time * velocity of sound)/2. In HC-SR04, there are 4 pin for connection, VCC, GND, TRIG and ECHO, where Trig is input and Echo pin is output. (More parameter and information about HC-SR04 could be viewed in http://www.micropik.com/PDF/HCSR04.pdf). How this sensor work can be viewed in following diagram more clearly.>
-
 
 ![HC-SR04](http://microcontrollerelectronics.com/wp-content/uploads/2014/10/HCSR04.jpg)
