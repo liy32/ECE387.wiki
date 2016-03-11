@@ -25,3 +25,122 @@ than 50cm, it will display “out of range”, lights and buzzer keeps state LOW
 
 ![LED light](http://a.pragprog.com/magazines/2010-07/images/leds__4z1zpv__.jpg)
 ![Buzzeer](http://www.futurlec.com/Pictures/PCB_Mount_Buzzer.jpg)
+
+  In distance sensor alarm, we connect all chips and components as shown below:
+![LCD connection](https://www.arduino.cc/en/uploads/Tutorial/LCD_Base_bb_Fritz.png)
+![HC-SR04](http://cdn.instructables.com/FBN/QVIF/HJA2EJX2/FBNQVIFHJA2EJX2.MEDIUM.jpg)
+
+###Three LED: 
+positive————pin 8, 9, 10
+
+negative————330Ω resistor————GND
+
+###Buzzer:
+Positive-----13
+
+Negative----330Ω resistor-----GND
+
+###HC-SR04:
+VCC----VCC
+
+GND----GND
+
+Trig-----pin7
+
+Echo----pin6
+
+###LCD1602 Screen:
+VSS----GND
+
+VDD----VCC
+
+VO-----10k Potential----VCC/GND
+
+RS-----pin12
+
+RW----GND
+
+E-------pin11
+
+D4-----pin5
+
+D5-----pin4
+
+D6------pin3
+
+D7-----pin2
+
+A-----330Ω Resistor------VCC
+
+K-----GND
+
+  I write Arduino code to control these components. First of all, I define all pin number, and use LCD Arduino liarbry: "LiquidCrystal.h", which could use simple function in library to control LCD1602. I use function “lcd.print()” function to display my project name and distance value, function"lcd.clear()" to clear screen in order to display distance value next. 
+
+`#define trigPin 7`
+
+`#define echoPin 6`
+
+`#define led 8`
+
+`#define led2 9`
+
+`#define led3 10`
+
+`#define buzzer 13`
+
+`#include <LiquidCrystal.h>`
+
+`LiquidCrystal lcd(12, 11, 5, 4, 3, 2);`
+
+`int sound = 250;`
+
+`void setup() {`
+  
+`Serial.begin (9600);`
+  
+`pinMode(trigPin, OUTPUT);`
+
+  `pinMode(echoPin, INPUT);`
+
+  `pinMode(led, OUTPUT);`
+
+  `pinMode(led2, OUTPUT);`
+
+  `pinMode(led3, OUTPUT);`
+
+
+  `pinMode(buzzer, OUTPUT);`
+
+  `lcd.begin(16,2);`
+
+  `lcd.print("electronics");`
+
+  `lcd.setCursor(0,1);`
+
+  `lcd.print("project.org");`
+
+  `delay(2000);`
+
+  `lcd.clear();`
+
+  `lcd.print("Welcome To");`
+
+  `lcd.setCursor(0,1);`
+
+  `lcd.print("Distance Meter");`
+
+  `delay(2000);`
+
+  `lcd.clear();`
+
+  `lcd.setCursor(0,1);`
+
+  `lcd.print("ElectronicsProject");`
+ 
+`}`
+
+  In my code, “distance = (duration/2) *0.034049;” is used to calculate specific distance value where duration is time from sending signal to receiving pulse signal back, it is derived by function “pulseIn(echoPin, HIGH)”. I used formula mentioned above to calculate distance by duration times velocity of sound in cm/ms. This value could display on LCD 1602 directly. 
+  
+  As for buzzer and LED lights, I use if function to let them be HIGH state when distance is smaller than 30cm, and let buzzer produce sharper sound by changing its frequency from 250 to 270Hz in function “tone(buzzerpin, frequency);”. Thus, when distance is smaller than 5 cm finally, three LED would light and buzzer produces sharpest sound.
+
+  This distance sensor alarm could also be used in reality. For instance, it could be parking sensor, when driver park car, this sensor would remind them to avoid collision. It can also help blind person to avoid obstacles in front of them by sound. 
