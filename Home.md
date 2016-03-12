@@ -150,6 +150,11 @@ K-----GND
 
   This distance sensor alarm could also be used in reality. For instance, it could be parking sensor, when driver park car, this sensor would remind them to avoid collision. It can also help blind person to avoid obstacles in front of them by sound. 
 
+###Demo Video
+
+I recorded how this distance sensor alarm work and upload it in Youtube, here is the link of my video:
+[Demo Video](https://youtu.be/M2E4H7XWJAI)
+
 ###Citation
 http://www.instructables.com/id/Arduino-Distance-Detector-with-a-Buzzer-and-LEDs/
 
