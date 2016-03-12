@@ -144,3 +144,14 @@ K-----GND
   As for buzzer and LED lights, I use if function to let them be HIGH state when distance is smaller than 30cm, and let buzzer produce sharper sound by changing its frequency from 250 to 270Hz in function “tone(buzzerpin, frequency);”. Thus, when distance is smaller than 5 cm finally, three LED would light and buzzer produces sharpest sound.
 
   This distance sensor alarm could also be used in reality. For instance, it could be parking sensor, when driver park car, this sensor would remind them to avoid collision. It can also help blind person to avoid obstacles in front of them by sound. 
+
+###Citation
+http://www.instructables.com/id/Arduino-Distance-Detector-with-a-Buzzer-and-LEDs/
+
+https://en.wikipedia.org/wiki/Embedded_system
+
+https://www.arduino.cc/en/Tutorial/HelloWorld
+
+https://www.arduino.cc/en/Reference/Tone
+
+http://www.micropik.com/PDF/HCSR04.pdf
