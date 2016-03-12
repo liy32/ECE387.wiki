@@ -31,7 +31,7 @@ than 50cm, it will display “out of range”, lights and buzzer keeps state LOW
 ![HC-SR04](http://cdn.instructables.com/FBN/QVIF/HJA2EJX2/FBNQVIFHJA2EJX2.MEDIUM.jpg)
 
 
-**Three LED: **
+**Three LED:**
 
 positive————pin 8, 9, 10
 
@@ -160,3 +160,5 @@ https://www.arduino.cc/en/Tutorial/HelloWorld
 https://www.arduino.cc/en/Reference/Tone
 
 http://www.micropik.com/PDF/HCSR04.pdf
+
+http://www.embeddedadventures.com/datasheets/LCD-1602_hw_v1_doc_v1.pdf
