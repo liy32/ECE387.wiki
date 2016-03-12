@@ -30,6 +30,7 @@ than 50cm, it will display “out of range”, lights and buzzer keeps state LOW
 ![LCD connection](https://www.arduino.cc/en/uploads/Tutorial/LCD_Base_bb_Fritz.png)
 ![HC-SR04](http://cdn.instructables.com/FBN/QVIF/HJA2EJX2/FBNQVIFHJA2EJX2.MEDIUM.jpg)
 
+
 **Three LED: **
 
 positive————pin 8, 9, 10
